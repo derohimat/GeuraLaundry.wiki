@@ -1,6 +1,8 @@
+```
 private void Transaksi_Load(object sender, EventArgs e)
         {
-            MySqlConnection connection = new MySqlConnection("server=localhost;Database=db_laundry;username=root;password=;");
+            MySqlConnection connection = new             
+            MySqlConnection("server=localhost;Database=db_laundry;username=root;password=;");
             string selectQuery = "SELECT * FROM type";
             connection.Open();
 
@@ -15,3 +17,4 @@ private void Transaksi_Load(object sender, EventArgs e)
 
             connection.Close();
         }
+```
